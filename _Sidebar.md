@@ -1,7 +1,7 @@
 ## Cheat Sheets:
 - _Automation_:
   + [Ansible](https://github.com/Grimm-Child/.Matrix/blob/main/cheatsheets/ansible.md)
-  + Make
+  + [Makefile](https://github.com/Grimm-Child/.Matrix/blob/main/cheatsheets/makefile.md)
 - _Backend_:
   + [NGINX](https://github.com/Grimm-Child/.Matrix/blob/main/cheatsheets/nginx.md)
   + [NodeJS](https://github.com/Grimm-Child/.Matrix/blob/main/cheatsheets/nodejs.md)
